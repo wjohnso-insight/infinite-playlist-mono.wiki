@@ -1,0 +1,1 @@
+Specific information about the technology used to create InfinitePlaylist
