@@ -1,1 +1,1 @@
-Welcome to the infinite_playlist_mono wiki!
+InfinitePlaylist is a fullstack Node/Typescript application for creating, maintaining, and viewing a never-ending Spotify playlist.
