@@ -1,5 +1,5 @@
 **Stack**
-- [Nx](https://github.com/wjohnso-insight/infinite_playlist_mono/wiki/In%E2%80%90Flight-Logs)
+- [Nx](https://github.com/wjohnso-insight/infinite_playlist_mono/wiki/Nx)
 
 **Other**
-- [In-Flight Logs](https://github.com/wjohnso-insight/infinite_playlist_mono/wiki/Nx)
+- [In-Flight Logs](https://github.com/wjohnso-insight/infinite_playlist_mono/wiki/in-flight-logs)
