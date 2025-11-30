@@ -1,7 +1,7 @@
 
 # Husky – Git Hooks Made Easy
 
-[Husky](https://github.com/typsimple to manage **Git hooks** in JavaScript/TypeScript projects. It allows you to run scripts at key points in the Git lifecycle (e.g., before commits or pushes) to enforce code quality, run tests, or automate tasks.
+[Husky](https://github.com/typicode/husky) to manage **Git hooks** in JavaScript/TypeScript projects. It allows you to run scripts at key points in the Git lifecycle (e.g., before commits or pushes) to enforce code quality, run tests, or automate tasks.
 
 ## Key Features
 - **Easy Setup**: Configure hooks directly in your project without manual `.git/hooks` editing.
